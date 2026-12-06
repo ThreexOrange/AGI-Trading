@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "dependencies": {
-    "@binance/agentic-wallet": "1.12.0"
+    "@binance/agentic-wallet": "1.12.1"
   },
   "overrides": {
     "@binance/agentic-wallet": {
